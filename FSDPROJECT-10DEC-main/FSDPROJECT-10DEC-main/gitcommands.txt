@@ -1,0 +1,20 @@
+/* Initialize Empty git repository */
+git init
+/* First time developer or new developer*/
+git config --global user.name “DineshTKEC”
+git config --global user.email “dineshnath@kluniversity.in”
+/* Add files */
+git add .
+/* Add commit message */
+git commit -m “First project”
+/* Move to Branch name main */
+git branch -M main
+/* Create Move to github repository named
+FSDPROJECT1-10DEC */
+git remote add origin https://github.com/DineshTKEC/
+FSDPROJECT1-10DEC.git
+/* Push Project to Branch name main in github */
+git push -u origin main
+git checkout
+git log - project history along with Author, commit msg and
+time
